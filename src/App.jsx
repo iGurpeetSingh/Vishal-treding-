@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import AboutPage from './About.jsx';
+import AboutPage from './About.jsx';
 
 const WA = 'https://chat.whatsapp.com/IjX1UAs07DyJzKRc29A0Zq?s=cl&p=i&iam=2';
 const modules = [
