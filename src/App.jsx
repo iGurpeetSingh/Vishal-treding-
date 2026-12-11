@@ -29,12 +29,12 @@ const benefits = [
   ['Certificate','Professional certificate upon course completion']
 ];
 const faqs = [
-  ['Do I need prior trading experience?',"Not at all. The course is designed for complete beginners. We start from the basics and gradually build up to advanced concepts."],
-  ['What markets will I learn to trade?','The program covers Forex, Crypto, and Gold (XAUUSD), including Bitcoin and BTC Dominance analysis.'],
-  ['How long is the course?','The complete Basic to Advanced training program runs for 45 days.'],
-  ['Will there be practical sessions?','Yes. Training includes live chart analysis, real market examples, practical trading sessions, assignments, and weekly tests.'],
-  ['Will I get support after the course?','Students receive lifetime course access and learning support through the academy community.'],
-  ['Is trading risk-free?','No. Trading involves market risk and losses are possible. The course emphasizes risk management, discipline, and informed decisions—not guaranteed profits.']
+  ['Do I need prior trading experience?', "Not at all! Vishal Trading Academy's 45-Day course is designed for complete beginners. We start from the very basics and gradually build up to advanced concepts."],
+  ['What markets will I learn to trade?', 'You will learn Forex, Crypto, and Gold (XAUUSD) markets comprehensively. We also cover Bitcoin & BTC Dominance analysis for holistic market understanding.'],
+  ['Will I get community support?', "Absolutely! You'll get access to both WhatsApp and Telegram communities for daily market updates, doubt clearing, and peer support."],
+  ['Will I receive a certificate?', "Yes! Upon completion of the 45-day program, you'll receive a Certificate of Completion that you can add to your professional portfolio."],
+  ['Is the course available in Hindi?', 'Yes! The course provides both English and Hindi explanations to ensure clear understanding for all students.'],
+  ['Do you provide trading signals?', "No, we don't provide signals. Instead, we teach you how to analyze markets independently so you can make your own confident trading decisions."]
 ];
 function SectionHead({eyebrow,title,desc}) { return <div className="section-head"><span className="eyebrow">{eyebrow}</span><h2>{title}</h2>{desc&&<p>{desc}</p>}</div> }
 function App() {
