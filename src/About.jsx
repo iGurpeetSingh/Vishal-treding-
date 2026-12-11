@@ -1,4 +1,5 @@
 import React from 'react';
+import './About.css';
 
 const topics = [
   'Live Chart Analysis','Real Market Examples','Practical Trading Sessions',
